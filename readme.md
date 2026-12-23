@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Hirlandia Oliveira" src="https://capsule-render.vercel.app/api?type=soft&color=0:FFF3BF,50:FFE066,100:FFC933&height=210&section=header&text=Hirlandia%20Oliveira&fontSize=46&fontColor=3D2C00&fontAlignY=36"/>
+<img width="100%" alt="Hirlandia Oliveira" src="./banner.svg"/>
 
 <img alt="Consultora Salesforce, Análise de Dados, Sistemas de Informação" src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=22&duration=3000&pause=900&color=F2B705&center=true&vCenter=true&width=600&lines=Consultora+Salesforce+%E2%98%81%EF%B8%8F;An%C3%A1lise+de+Dados+%F0%9F%93%8A;Sistemas+de+Informa%C3%A7%C3%A3o+%F0%9F%92%BB"/>
 
@@ -20,7 +20,7 @@
 >
 > Possuo experiência profissional em rotinas administrativas, atendimento ao cliente e suporte operacional, o que fortaleceu minhas habilidades de **organização, análise de processos e foco em resultados**.
 
-<p align="center">🌻 · 💛 · 🌼 · 💛 · 🌻</p>
+<img width="100%" alt="" src="./divider.svg"/>
 
 <div align="center">
 
@@ -55,7 +55,7 @@
 
 </div>
 
-<p align="center">🌻 · 💛 · 🌼 · 💛 · 🌻</p>
+<img width="100%" alt="" src="./divider.svg"/>
 
 ## 🌟 Projetos em destaque
 
@@ -97,4 +97,4 @@ Temperatura pela API Open-Meteo, com gráfico.
 - 🎮 Gosto de jogos, o que estimula raciocínio lógico e resolução de problemas
 - 🤝 Interesse em ambientes colaborativos e aprendizado constante
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=soft&color=0:FFF3BF,50:FFE066,100:FFC933&height=110&section=footer"/>
+<img width="100%" alt="" src="./divider.svg"/>
