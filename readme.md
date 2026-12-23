@@ -1,18 +1,32 @@
 # 👩🏽‍💻 Hirlandia Oliveira
 
-**`Analista de Dados | TI`**
+**`Consultora Salesforce | Análise de Dados`**
 
-Sou estudante de **Sistemas de Informação** e profissional em **transição para a área de Tecnologia**, com foco em **Análise de Dados**.  
-Atualmente participo do **Programa Analista de Dados Júnior – Generation Brasil**, onde desenvolvo competências em **Python, SQL, análise exploratória de dados, visualização e resolução de problemas orientada a dados**.
+Sou estudante de **Sistemas de Informação** e estagiária **Consultora Salesforce** na **TAAK**, com formação em **Análise de Dados**.  
+Participei do **Programa Analista de Dados Júnior – Generation Brasil**, onde desenvolvi competências em **Python, SQL, análise exploratória de dados, visualização e resolução de problemas orientada a dados**.
 
-Possuo experiência profissional em rotinas administrativas, atendimento ao cliente e suporte operacional, o que fortaleceu minhas habilidades de **organização, análise de processos e foco em resultados**. Busco oportunidades para aplicar dados na **melhoria de processos e apoio à tomada de decisão**.
+Na área de Salesforce, venho desenvolvendo conhecimentos em **Sales Cloud, Service Cloud, Field Service, Screen Flow, Omni-Channel, Einstein, Plataforma e chatbots**.
+
+Possuo experiência profissional em rotinas administrativas, atendimento ao cliente e suporte operacional, o que fortaleceu minhas habilidades de **organização, análise de processos e foco em resultados**.
 
 🔗 **LinkedIn:**  
 https://www.linkedin.com/in/hirlandiaoliveira/
 
 ---
 
+### 🚀 Projeto em destaque
+
+**[MeuPreço](https://webapp-pricing-calculator.onrender.com/)**: plataforma web de precificação e gestão financeira para microempreendedores individuais, desenvolvida em grupo na FSA e apresentada no XIX SAPEX 2026.
+
+---
+
 ### 🛠️ Tecnologias e Ferramentas
+
+**Salesforce**
+<br/>
+<img align="left" width="30px" title="Salesforce" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/salesforce/salesforce-original.svg"/>
+
+<br/><br/>
 
 **Dados & Programação**
 <br/>
